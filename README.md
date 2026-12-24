@@ -10,7 +10,7 @@ Aris Rault, Duke Kunshan University · ar846@duke.edu · Individual entry
 | Item | Link |
 |---|---|
 | Proposal (PDF) | [`DESTER_Proposal.pdf`](DESTER_Proposal.pdf) |
-| Pitch video (MP4, 3 to 5 min) | [`DESTER_Pitch.mp4`](DESTER_Pitch.mp4) (backup link: _add Duke Box link here_) |
+| Pitch video (MP4, 3 to 5 min) | [`DESTER_Pitch.mp4`](DESTER_Pitch.mp4) (backup link: https://duke.box.com/s/5yyeodsjazir8fcuv4bb3az3b2opdb06 ) |
 | Demo video (MP4, no voice) | [`DESTER_Demo.mp4`](DESTER_Demo.mp4) |
 | Prototype | The DESTER route engine and dashboard, below |
 
